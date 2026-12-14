@@ -51,7 +51,7 @@ dev = [
     "ruff>=0.17.6",
     "ty>=0.0.112",
     "vulture",
-    "biston>=0.7.7",
+    "biston>=0.7.8",
     "deptry",
     "poethepoet>=0.49.0",
     "madoqua>=0.2.12",
