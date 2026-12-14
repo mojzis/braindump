@@ -58,7 +58,7 @@ dev = [
     "gerenuk>=0.5.10",
     "zorilla>=0.2.9",
     "pycoati>=0.2.17",
-    "ty-find>=0.5.5",
+    "ty-find>=0.5.6",
     "playwright>=1.65.2",
 ]
 
