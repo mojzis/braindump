@@ -59,7 +59,7 @@ dev = [
     "zorilla>=0.2.9",
     "pycoati>=0.2.17",
     "ty-find>=0.5.5",
-    "playwright>=1.65.2",
+    "playwright>=1.66.0",
 ]
 
 [project.scripts]
